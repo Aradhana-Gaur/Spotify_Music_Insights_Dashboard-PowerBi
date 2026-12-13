@@ -1,92 +1,45 @@
-# 🎧 Spotify-Music-Insights-Dashboard
-An interactive and visually themed Power BI dashboard created using DAX and an Excel dataset. This project analyzes Spotify music data - highlighting top streamed songs, popular artists, genre trends, and monthly stream breakdowns.
+# 🎧 Spotify Music Insights Dashboard
+
+An interactive Power BI dashboard analyzing the most streamed Spotify songs: top tracks and artists, release-date trends, and the musical profile of each track.
 
 ## 📸 Dashboard Preview
 ![Spotify Dashboard Preview](assets/dashboard-screenshot.png)
 
-## 📌 Key Insights  
-- The Weekend is among the most streamed artists
-- December shows the highest stream volume
-- Most songs are in **major key** and clustered around specific **modes**
-- Custom visuals, slicers, and KPIs enhance interactivity and insights
+## ⚡ Quick Highlights
+- **945 tracks**, **489bn total streams**, **518M average streams per track**
+- **The Weeknd** is the most streamed artist (~23.9bn streams including collaborations); **Blinding Lights** is the most streamed track (3.70bn streams)
+- Tracks released in **January** account for the most streams (~96.8bn, about 20% of the total)
+- Tracks released on **Fridays** account for ~48% of all streams
+- ~58% of tracks are in **major** mode
+
+> Note: the dataset has no daily listening data, so monthly and weekday views are based on each track's **release date**.
+
+## 🧩 Dashboard Features
+- Slicers for **Track**, **Release Date** range and **Artist**
+- KPI cards: total streams, number of tracks, average streams
+- Streams by release date (trend), tracks and streams by release month, streams by release weekday
+- Track spotlight: release date, streams, mode and key
+- Music profile: energy, speechiness and liveness percentages
+- **Top 5 Most Streamed Tracks** with cover art, and a **Reset** button
 
 ## 📂 Dataset
-- Source: Cleaned and structured Spotify dataset (imported via Excel)
-- You can also refer to public Spotify datasets on [Kaggle] (https://www.kaggle.com/datasets)
+- 953 tracks and 25 fields: track and artist, release date, Spotify/Apple/Deezer playlists and charts, streams, BPM, key, mode, danceability, valence, energy, acousticness, instrumentalness, liveness, speechiness, cover URL
+- Source data loaded from Excel into Power BI
 
-## 🚀 How to View the Dashboard
+## 🚀 How to View
 1. Clone or download this repository
-2. Open the '.pbix' file in Power BI Desktop
-3. Ensure the 'spotify_music_data.xlsx' file is in the same folder
-4. Refresh data if needed
+2. Open the `.pbix` file in Power BI Desktop
+3. Use the slicers on the report to explore tracks, artists and dates
 
 ## ⚙ Tools & Technologies
-- Microsoft Power BI 
-- DAX (Data Analysis Expressions)
-- Microsoft Excel (as data source)
+- Microsoft Power BI Desktop
+- DAX (Calendar table and date fields)
+- Microsoft Excel (data source)
 
 ## 👤 Author
-Created by **Aradhana Gaur** Feel free to explore, fork, and give feedback!
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**Aradhana Gaur**  
+📧 aradhana.gaur.in@gmail.com  
+🔗 [LinkedIn](https://linkedin.com/in/aradhanagaur03)
 
 
 
