@@ -8,7 +8,7 @@ An interactive Power BI dashboard analyzing the most streamed Spotify songs: top
 ## ⚡ Quick Highlights
 - **945 tracks**, **489bn total streams**, **518M average streams per track**
 - **The Weeknd** is the most streamed artist (~23.9bn streams including collaborations); **Blinding Lights** is the most streamed track (3.70bn streams)
-- Tracks released in **January** account for the most streams (~96.8bn, about 20% of the total)
+- Tracks released in **January** account for the most streams (~96.7bn, about 20% of the total)
 - Tracks released on **Fridays** account for ~48% of all streams
 - ~58% of tracks are in **major** mode
 
@@ -33,7 +33,7 @@ An interactive Power BI dashboard analyzing the most streamed Spotify songs: top
 
 ## ⚙ Tools & Technologies
 - Microsoft Power BI Desktop
-- DAX (Calendar table and date fields)
+- DAX (calculated Calendar table) and Power Query (data cleaning, date fields)
 - Microsoft Excel (data source)
 
 ## 👤 Author
